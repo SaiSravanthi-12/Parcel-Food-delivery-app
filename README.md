@@ -32,15 +32,16 @@ This project focuses on creating an intuitive UI and smooth flow for both custom
 ---
 
 ## 📂 Folder Structure
-parcel-food-delivery-app/
-├── src/
-│ ├── components/
-│ ├── pages/
-│ ├── assets/
-│ ├── App.jsx
-│ └── index.js
-├── public/
-├── package.json
+
+parcel-food-delivery-app/  
+├── src/  
+│   ├── components/  
+│   ├── pages/  
+│   ├── assets/  
+│   ├── App.jsx  
+│   └── index.js  
+├── public/  
+├── package.json  
 └── README.md
 
 
