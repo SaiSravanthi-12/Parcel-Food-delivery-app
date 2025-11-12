@@ -52,18 +52,18 @@ parcel-food-delivery-app/
    ```bash
    git clone https://github.com/SaiSravanthi-12/Parcel-Food-delivery-app.git
 Navigate to the project folder:
- ```bash
-
+```
 cd Parcel-Food-delivery-app
-
+```
 Install dependencies:
-
+```
 npm install
-
+```
 
 Run the development server:
-
+```
 npm run dev
+```
 
 🌐 Future Enhancements:
 
